@@ -1,0 +1,1 @@
+Place your original licensed FC Mittraphap Clear OTF font files here, retaining the uploaded names: FCMittraphapClear-Regular(2).otf, FCMittraphapClear-Light(2).otf, FCMittraphapClear-Bold(2).otf, FCMittraphapClear-Black(2).otf. No fonts distributed.
